@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FC"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_gravity="center"
+        android:visibility="gone" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <DetailRow android:id="@+id/tvDate" app:label="Date" app:value="-" />
+                    <DetailRow android:id="@+id/tvAtm" app:label="ATM" app:value="-" />
+                    <DetailRow android:id="@+id/tvClient" app:label="Client" app:value="-" />
+                    <DetailRow android:id="@+id/tvType" app:label="Type" app:value="-" />
+                    <DetailRow android:id="@+id/tvEngineer" app:label="Engineer" app:value="-" />
+                    <DetailRow android:id="@+id/tvStatus" app:label="Status" app:value="-" />
+                    <DetailRow android:id="@+id/tvFindings" app:label="Findings" app:value="-" />
+                    <DetailRow android:id="@+id/tvAction" app:label="Action Taken" app:value="-" />
+                    <DetailRow android:id="@+id/tvRecommendations" app:label="Recommendations" app:value="-" />
+                    <DetailRow android:id="@+id/tvNextPm" app:label="Next PM" app:value="-" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,5 @@
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep class com.agit.atm.api.models.** { *; }
+-dontwarn okhttp3.**
+-dontwarn retrofit2.**

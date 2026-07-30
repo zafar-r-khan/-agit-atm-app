@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard" />
+    <item
+        android:id="@+id/atmsFragment"
+        android:icon="@drawable/ic_atm"
+        android:title="ATMs" />
+    <item
+        android:id="@+id/complaintsFragment"
+        android:icon="@drawable/ic_complaint"
+        android:title="Complaints" />
+    <item
+        android:id="@+id/maintenanceFragment"
+        android:icon="@drawable/ic_maintenance"
+        android:title="Maintenance" />
+    <item
+        android:id="@+id/stockFragment"
+        android:icon="@drawable/ic_stock"
+        android:title="Stock" />
+</menu>

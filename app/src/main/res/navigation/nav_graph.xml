@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.agit.atm.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/atmsFragment"
+        android:name="com.agit.atm.ui.atms.AtmsFragment"
+        android:label="ATMs"
+        tools:layout="@layout/fragment_atms" />
+
+    <fragment
+        android:id="@+id/atmDetailFragment"
+        android:name="com.agit.atm.ui.atms.AtmDetailFragment"
+        android:label="ATM Detail"
+        tools:layout="@layout/fragment_atm_detail">
+        <argument android:name="atmId" android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/complaintsFragment"
+        android:name="com.agit.atm.ui.complaints.ComplaintsFragment"
+        android:label="Complaints"
+        tools:layout="@layout/fragment_complaints" />
+
+    <fragment
+        android:id="@+id/complaintDetailFragment"
+        android:name="com.agit.atm.ui.complaints.ComplaintDetailFragment"
+        android:label="Complaint Detail"
+        tools:layout="@layout/fragment_complaint_detail">
+        <argument android:name="complaintId" android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/maintenanceFragment"
+        android:name="com.agit.atm.ui.maintenance.MaintenanceFragment"
+        android:label="Maintenance"
+        tools:layout="@layout/fragment_maintenance" />
+
+    <fragment
+        android:id="@+id/maintenanceDetailFragment"
+        android:name="com.agit.atm.ui.maintenance.MaintenanceDetailFragment"
+        android:label="Maintenance Detail"
+        tools:layout="@layout/fragment_maintenance_detail">
+        <argument android:name="maintenanceId" android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/stockFragment"
+        android:name="com.agit.atm.ui.stock.StockFragment"
+        android:label="Stock"
+        tools:layout="@layout/fragment_stock" />
+
+</navigation>
