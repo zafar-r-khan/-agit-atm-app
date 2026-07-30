@@ -35,15 +35,42 @@
                     android:layout_height="wrap_content"
                     android:orientation="vertical">
 
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvTicket" app:label="Ticket" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvDescription" app:label="Description" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvStatus" app:label="Status" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvPriority" app:label="Priority" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvAtm" app:label="ATM" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvClient" app:label="Client" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvEngineer" app:label="Engineer" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvCreated" app:label="Created" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvResolved" app:label="Resolved" app:value="-" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Ticket" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvTicket" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Description" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvDescription" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Status" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvStatus" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Priority" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvPriority" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="ATM" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvAtm" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Client" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvClient" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Engineer" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvEngineer" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Created" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvCreated" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Resolved" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvResolved" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
         </LinearLayout>

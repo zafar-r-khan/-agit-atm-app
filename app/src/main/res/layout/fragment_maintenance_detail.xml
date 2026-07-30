@@ -35,16 +35,46 @@
                     android:layout_height="wrap_content"
                     android:orientation="vertical">
 
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvDate" app:label="Date" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvAtm" app:label="ATM" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvClient" app:label="Client" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvType" app:label="Type" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvEngineer" app:label="Engineer" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvStatus" app:label="Status" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvFindings" app:label="Findings" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvAction" app:label="Action Taken" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvRecommendations" app:label="Recommendations" app:value="-" />
-                    <com.agit.atm.utils.DetailRow android:id="@+id/tvNextPm" app:label="Next PM" app:value="-" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Date" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvDate" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="ATM" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvAtm" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Client" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvClient" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Type" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvType" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Engineer" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvEngineer" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Status" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvStatus" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Findings" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvFindings" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Action Taken" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvAction" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Recommendations" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvRecommendations" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingVertical="8dp">
+                        <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Next PM" android:textColor="#A0AEC0" android:textSize="13sp" />
+                        <TextView android:id="@+id/tvNextPm" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="#1A1A2E" android:textSize="14sp" android:text="-" />
+                    </LinearLayout>
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
         </LinearLayout>
