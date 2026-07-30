@@ -30,15 +30,32 @@ jobs:
           echo "/usr/local/lib/android/sdk/platform-tools" >> $GITHUB_PATH
           yes | /usr/local/lib/android/sdk/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null 2>&1 || true
 
+      - name: Check commit
+        run: |
+          echo "Commit: $(git log --oneline -1)"
+          echo "Files:"
+          grep -n "ic_menu\|setValue\|checkedButton" app/src/main/java/com/agit/atm/MainActivity.kt app/src/main/java/com/agit/atm/ui/atms/AtmDetailFragment.kt app/src/main/java/com/agit/atm/ui/complaints/AddComplaintActivity.kt || true
+
       - name: Build APK
         env:
           AGIT_API_HOST: ${{ inputs.api_host || '10.0.1.53' }}
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug
+          ./gradlew clean assembleDebug --no-build-cache
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: agit-atm-app
           path: app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Create Release
+        if: success()
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.run_number }}
+          name: "Build #${{ github.run_number }}"
+          files: app/build/outputs/apk/debug/app-debug.apk
+          draft: false
+          prerelease: false
+          generate_release_notes: false
