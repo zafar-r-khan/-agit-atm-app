@@ -30,16 +30,16 @@ class MaintenanceDetailFragment : Fragment() {
         }
         viewModel.detail.observe(viewLifecycleOwner) { m ->
             if (m != null) {
-                binding.tvDate.text = m.visit_date ?: "-"
-                binding.tvAtm.text = m.atm_name ?: m.atm_code ?: "-"
-                binding.tvClient.text = m.client_name ?: "-"
-                binding.tvType.text = m.service_type ?: "-"
-                binding.tvEngineer.text = m.engineer_name ?: "-"
-                binding.tvStatus.text = m.status ?: "-"
-                binding.tvFindings.text = m.findings ?: "-"
-                binding.tvAction.text = m.action_taken ?: "-"
-                binding.tvRecommendations.text = m.recommendations ?: "-"
-                binding.tvNextPm.text = m.next_pm_date ?: "-"
+                binding.tvDate.setValue(m.visit_date ?: "-")
+                binding.tvAtm.setValue(m.atm_name ?: m.atm_code ?: "-")
+                binding.tvClient.setValue(m.client_name ?: "-")
+                binding.tvType.setValue(m.service_type ?: "-")
+                binding.tvEngineer.setValue(m.engineer_name ?: "-")
+                binding.tvStatus.setValue(m.status ?: "-")
+                binding.tvFindings.setValue(m.findings ?: "-")
+                binding.tvAction.setValue(m.action_taken ?: "-")
+                binding.tvRecommendations.setValue(m.recommendations ?: "-")
+                binding.tvNextPm.setValue(m.next_pm_date ?: "-")
             }
         }
 

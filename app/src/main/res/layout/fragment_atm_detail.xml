@@ -35,19 +35,19 @@
                     android:layout_height="wrap_content"
                     android:orientation="vertical">
 
-                    <DetailRow android:id="@+id/tvAtmId" app:label="ATM ID" app:value="-" />
-                    <DetailRow android:id="@+id/tvName" app:label="Name" app:value="-" />
-                    <DetailRow android:id="@+id/tvClient" app:label="Client" app:value="-" />
-                    <DetailRow android:id="@+id/tvLocation" app:label="Location" app:value="-" />
-                    <DetailRow android:id="@+id/tvType" app:label="Type" app:value="-" />
-                    <DetailRow android:id="@+id/tvModel" app:label="Model" app:value="-" />
-                    <DetailRow android:id="@+id/tvStatus" app:label="Status" app:value="-" />
-                    <DetailRow android:id="@+id/tvSerial" app:label="Serial No" app:value="-" />
-                    <DetailRow android:id="@+id/tvIp" app:label="IP Address" app:value="-" />
-                    <DetailRow android:id="@+id/tvInstallDate" app:label="Install Date" app:value="-" />
-                    <DetailRow android:id="@+id/tvWarranty" app:label="Warranty" app:value="-" />
-                    <DetailRow android:id="@+id/tvContact" app:label="Contact" app:value="-" />
-                    <DetailRow android:id="@+id/tvContactPhone" app:label="Contact Phone" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvAtmId" app:label="ATM ID" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvName" app:label="Name" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvClient" app:label="Client" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvLocation" app:label="Location" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvType" app:label="Type" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvModel" app:label="Model" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvStatus" app:label="Status" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvSerial" app:label="Serial No" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvIp" app:label="IP Address" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvInstallDate" app:label="Install Date" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvWarranty" app:label="Warranty" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvContact" app:label="Contact" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvContactPhone" app:label="Contact Phone" app:value="-" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
         </LinearLayout>

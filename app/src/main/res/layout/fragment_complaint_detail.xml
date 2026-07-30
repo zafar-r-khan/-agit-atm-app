@@ -35,15 +35,15 @@
                     android:layout_height="wrap_content"
                     android:orientation="vertical">
 
-                    <DetailRow android:id="@+id/tvTicket" app:label="Ticket" app:value="-" />
-                    <DetailRow android:id="@+id/tvDescription" app:label="Description" app:value="-" />
-                    <DetailRow android:id="@+id/tvStatus" app:label="Status" app:value="-" />
-                    <DetailRow android:id="@+id/tvPriority" app:label="Priority" app:value="-" />
-                    <DetailRow android:id="@+id/tvAtm" app:label="ATM" app:value="-" />
-                    <DetailRow android:id="@+id/tvClient" app:label="Client" app:value="-" />
-                    <DetailRow android:id="@+id/tvEngineer" app:label="Engineer" app:value="-" />
-                    <DetailRow android:id="@+id/tvCreated" app:label="Created" app:value="-" />
-                    <DetailRow android:id="@+id/tvResolved" app:label="Resolved" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvTicket" app:label="Ticket" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvDescription" app:label="Description" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvStatus" app:label="Status" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvPriority" app:label="Priority" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvAtm" app:label="ATM" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvClient" app:label="Client" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvEngineer" app:label="Engineer" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvCreated" app:label="Created" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvResolved" app:label="Resolved" app:value="-" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
         </LinearLayout>

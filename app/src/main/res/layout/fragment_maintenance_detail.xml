@@ -35,16 +35,16 @@
                     android:layout_height="wrap_content"
                     android:orientation="vertical">
 
-                    <DetailRow android:id="@+id/tvDate" app:label="Date" app:value="-" />
-                    <DetailRow android:id="@+id/tvAtm" app:label="ATM" app:value="-" />
-                    <DetailRow android:id="@+id/tvClient" app:label="Client" app:value="-" />
-                    <DetailRow android:id="@+id/tvType" app:label="Type" app:value="-" />
-                    <DetailRow android:id="@+id/tvEngineer" app:label="Engineer" app:value="-" />
-                    <DetailRow android:id="@+id/tvStatus" app:label="Status" app:value="-" />
-                    <DetailRow android:id="@+id/tvFindings" app:label="Findings" app:value="-" />
-                    <DetailRow android:id="@+id/tvAction" app:label="Action Taken" app:value="-" />
-                    <DetailRow android:id="@+id/tvRecommendations" app:label="Recommendations" app:value="-" />
-                    <DetailRow android:id="@+id/tvNextPm" app:label="Next PM" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvDate" app:label="Date" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvAtm" app:label="ATM" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvClient" app:label="Client" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvType" app:label="Type" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvEngineer" app:label="Engineer" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvStatus" app:label="Status" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvFindings" app:label="Findings" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvAction" app:label="Action Taken" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvRecommendations" app:label="Recommendations" app:value="-" />
+                    <com.agit.atm.utils.DetailRow android:id="@+id/tvNextPm" app:label="Next PM" app:value="-" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
         </LinearLayout>
