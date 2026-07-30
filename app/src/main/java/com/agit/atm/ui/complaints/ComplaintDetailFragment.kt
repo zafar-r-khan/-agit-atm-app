@@ -30,15 +30,15 @@ class ComplaintDetailFragment : Fragment() {
         }
         viewModel.detail.observe(viewLifecycleOwner) { c ->
             if (c != null) {
-                binding.tvTicket.setValue(c.ticket_number ?: "#${c.id}")
-                binding.tvDescription.setValue(c.description ?: "-")
-                binding.tvStatus.setValue(c.status ?: "-")
-                binding.tvPriority.setValue(c.priority ?: "-")
-                binding.tvAtm.setValue(c.atm_name ?: c.atm_code ?: "-")
-                binding.tvClient.setValue(c.client_name ?: "-")
-                binding.tvEngineer.setValue(c.assigned_name ?: "Unassigned")
-                binding.tvCreated.setValue(c.created_at ?: "-")
-                binding.tvResolved.setValue(c.resolved_at ?: "-")
+                binding.tvTicket.text = c.ticket_number ?: "#${c.id}"
+                binding.tvDescription.text = c.description ?: "-"
+                binding.tvStatus.text = c.status ?: "-"
+                binding.tvPriority.text = c.priority ?: "-"
+                binding.tvAtm.text = c.atm_name ?: c.atm_code ?: "-"
+                binding.tvClient.text = c.client_name ?: "-"
+                binding.tvEngineer.text = c.assigned_name ?: "Unassigned"
+                binding.tvCreated.text = c.created_at ?: "-"
+                binding.tvResolved.text = c.resolved_at ?: "-"
             }
         }
 

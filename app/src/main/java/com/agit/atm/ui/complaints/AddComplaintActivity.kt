@@ -49,7 +49,7 @@ class AddComplaintActivity : AppCompatActivity() {
             val clientId = if (binding.spinnerClient.selectedItemPosition > 0)
                 clients.getOrNull(binding.spinnerClient.selectedItemPosition - 1)?.id ?: 0 else 0
             val desc = binding.etDescription.text.toString().trim()
-            val priority = when (binding.togglePriority.checkedButtonId) {
+            val priority = when (binding.togglePriority.checkedRadioButtonId) {
                 R.id.btnLow -> "Low"
                 R.id.btnMedium -> "Medium"
                 R.id.btnHigh -> "High"

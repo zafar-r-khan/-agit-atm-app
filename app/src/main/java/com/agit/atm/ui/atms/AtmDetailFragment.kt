@@ -30,19 +30,19 @@ class AtmDetailFragment : Fragment() {
         }
         viewModel.detail.observe(viewLifecycleOwner) { atm ->
             if (atm != null) {
-                binding.tvAtmId.setValue(atm.atm_id ?: "-")
-                binding.tvName.setValue(atm.atm_name ?: "-")
-                binding.tvClient.setValue(atm.client_name ?: "-")
-                binding.tvLocation.setValue(atm.location ?: "-")
-                binding.tvType.setValue(atm.type ?: "-")
-                binding.tvModel.setValue(atm.model ?: "-")
-                binding.tvStatus.setValue(atm.status ?: "-")
-                binding.tvSerial.setValue(atm.serial_no ?: "-")
-                binding.tvIp.setValue(atm.ip_address ?: "-")
-                binding.tvInstallDate.setValue(atm.install_date ?: "-")
-                binding.tvWarranty.setValue(atm.warranty_expiry ?: "-")
-                binding.tvContact.setValue(atm.contact_person ?: "-")
-                binding.tvContactPhone.setValue(atm.contact_phone ?: "-")
+                binding.tvAtmId.text = atm.atm_id ?: "-"
+                binding.tvName.text = atm.atm_name ?: "-"
+                binding.tvClient.text = atm.client_name ?: "-"
+                binding.tvLocation.text = atm.location ?: "-"
+                binding.tvType.text = atm.type ?: "-"
+                binding.tvModel.text = atm.model ?: "-"
+                binding.tvStatus.text = atm.status ?: "-"
+                binding.tvSerial.text = atm.serial_no ?: "-"
+                binding.tvIp.text = atm.ip_address ?: "-"
+                binding.tvInstallDate.text = atm.install_date ?: "-"
+                binding.tvWarranty.text = atm.warranty_expiry ?: "-"
+                binding.tvContact.text = atm.contact_person ?: "-"
+                binding.tvContactPhone.text = atm.contact_phone ?: "-"
             }
         }
 
